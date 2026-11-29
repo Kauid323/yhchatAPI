@@ -962,15 +962,15 @@ message LiveMessage { // 对应 cmd: live_video_user_hang_up
 // 和 BotBoardMessage 相同
 
 // 在线设备
-// #region ClientsRequest
-message ClientsRequest {
+// #region ClientsResponse
+message Clients {
     Status status = 1;           // 响应状态
     ClientsInfo devices = 2; // 设备列表（多个）
 }
-// #endregion ClientsRequest
+// #endregion ClientsResponse
 
-// #region ClientsInfoResponse
-message ClientsInfoResponse  {
+// #region ClientsInfo
+message ClientsInfo  {
     string user_id = 1;          // 用户id
     string platform = 3;         // "android"/"windows"/"Web"
     string device_id = 4;        // 设备ID
